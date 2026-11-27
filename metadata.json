@@ -1,0 +1,6 @@
+{
+  "name": "Analyst Path",
+  "description": "A Telugu-English 180-day Data Analyst learning roadmap with JARVIS AI voice & text tutor, YouTube Telugu tutorial integration, interactive answer checking, local progress tracking, JSON backup, and synthetic practice datasets.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
